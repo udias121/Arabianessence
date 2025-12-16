@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Árabe Essence | Perfumes Importados de Luxo</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght:300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --bordo: #6d002c;
+            --bordo-escuro: #4a001f;
+            --dourado: #d4af37;
+            --esmeralda: #0e6b50;
+            --fundo: #f7f5f2;
+            --texto: #2c2c2c;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            background: var(--fundo);
+            font-family: 'Montserrat', sans-serif;
+            color: var(--texto);
+            line-height: 1.7;
+        }
+
+        /* HEADER */
+        header {
+            background: linear-gradient(90deg, var(--bordo), var(--bordo-escuro));
+            padding: 15px 30px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+            position: sticky;
+            top: 0;
+            z-index: 999;
+        }
+
+        .logo-img {
+            height: 90px;
+            width: auto;
+        }
+
+        /* MENU - fonte reduzida para evitar quebra */
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 10px;
+            margin: 0;
+            padding: 0;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            padding: 8px 14px;
+            font-weight: 600;
+            border-radius: 8px;
+            color: var(--dourado);
+            transition: 0.3s;
+            font-size: 0.82rem; /* tamanho reduzido */
+            white-space: nowrap; /* impede que quebre */
+        }
+
+        nav ul li a:hover {
+            background: var(--esmeralda);
+            color: #fff;
+            box-shadow: 0 0 10px rgba(0,0,0,0.3);
+        }
+
+        nav ul li a.active {
+            background: var(--esmeralda);
+            border: 2px solid var(--dourado);
+            color: white;
+        }
+
+        /* MAIN */
+        main {
+            max-width: 1200px;
+            margin: 40px auto;
+            background: #fff;
+            padding: 40px 30px;
+            border-radius: 16px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.12);
+        }
+
+        .content-section {
+            display: none;
+            padding-bottom: 40px;
+            border-bottom: 1px solid #eee;
+            animation: fade 0.5s;
+        }
+
+        #quem-somos { display: block; }
+
+        @keyframes fade {
+            from { opacity: 0; transform: translateY(12px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .content-section h2 {
+            font-size: 2.2rem;
+            color: var(--bordo);
+            border-left: 6px solid var(--esmeralda);
+            padding-left: 15px;
+            margin-bottom: 25px;
+            font-weight: 700;
+        }
+
+        .content-section p {
+            font-size: 1.12rem;
+            text-align: justify;
+        }
+
+        /* TABELA */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 25px;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        th {
+            background: var(--esmeralda);
+            color: white;
+            padding: 14px;
+        }
+
+        td {
+            padding: 14px;
+            border: 1px solid #ddd;
+        }
+
+        tr:nth-child(even) { background: #f2f2f2; }
+
+        /* SWOT */
+        #swot ul {
+            list-style: none;
+            padding: 0;
+            display: grid;
+            grid-template-columns: repeat(auto-fit,minmax(260px,1fr));
+            gap: 20px;
+        }
+
+        #swot li {
+            padding: 20px;
+            border-radius: 12px;
+            color: white;
+            box-shadow: 0 0 12px rgba(0,0,0,0.18);
+        }
+
+        .forca { background: #0d7a38; }
+        .fraqueza { background: var(--bordo); }
+        .oportunidade { background: var(--esmeralda); }
+        .ameaca { background: #9b0000; }
+
+        #swot h3 {
+            margin-top: 0;
+            color: var(--dourado);
+            font-size: 1.4rem;
+        }
+
+        footer {
+            margin-top: 40px;
+            background: var(--bordo-escuro);
+            color: var(--dourado);
+            text-align: center;
+            padding: 18px;
+            font-size: 0.95rem;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <img src="logo.jpeg" alt="Logo Arabian Essence" class="logo-img">
+
+    <nav>
+        <ul>
+            <li><a href="#quem-somos" class="nav-link active">Quem Somos</a></li>
+            <li><a href="#diferencial" class="nav-link">Diferencial</a></li>
+            <li><a href="#mvv" class="nav-link">Missão, Visão e Valores</a></li>
+            <li><a href="#modelo-negocio" class="nav-link">Modelo de Negócio</a></li>
+            <li><a href="#fotos-produtos" class="nav-link">Fotos dos Produtos</a></li>
+            <li><a href="#financeiro" class="nav-link">Financeiro</a></li>
+            <li><a href="#swot" class="nav-link">SWOT</a></li>
+            <li><a href="#mensagem-final" class="nav-link">Mensagem Final</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+    <!-- TODO SEU CONTEÚDO ORIGINAL (SEM ALTERAÇÕES) -->
+
+    <section id="quem-somos" class="content-section">
+        <h2>Quem Somos</h2>
+        <p>Arabian Essence é uma loja de perfumes importados que a tua no ramo de beleza e bem-estar na cidade de vitória da conquista, levando qualidade e bem-estar para seus clientes a perfumaria árabe estabeleceu uma reputação global de excelência, suportada por três pilares essenciais a utilização de matérias-primas nobres, um desempenho técnico superior em fixação e projeção e uma proposta de valor que oferece luxo</p>
+        <p>Os perfumes árabes são conhecidos pelos aromas...</p>
+    </section>
+
+    <section id="diferencial" class="content-section">
+        <h2>Diferencial</h2>
+        <p>Produtos importados de excelente qualidade marcas desejadas que público deseja.
+O atendimento não fica para trás nossa equipe é disposta e engajada para atender cada cliente com excelência nossos produtos importados têm selo de autenticidade. Produtos de qualidade aroma sofisticados para os amantes de perfumes</p>
+    </section>
+
+    <section id="mvv" class="content-section">
+        <h2>Missão, Visão e Valores</h2>
+        <p>A missão da loja é fidelizar o cliente com um bom atendimento bons produtos com preços justos que alcança uma boa parte da cidade nossa visão é crescer no comercio da cidade os valores da Arabian Essence e levar qualidade transparência em um mercado que cresceu ao logo dos anos.</p>
+    </section>
+
+    <section id="modelo-negocio" class="content-section">
+        <h2>Modelo de Negócio (Business Model Canvas)</h2>
+        <p>Segue abaixo o detalhamento completo...</p>
+        <img src="canva.JPG" style="width:100%; border-radius:10px;">
+        <p style="text-align:center; font-style:italic;">Consulte o Canvas para detalhes...</p>
+    </section>
+
+    <section id="fotos-produtos" class="content-section">
+        <h2>Nossa Coleção de Perfumes Importados</h2>
+        <img src="fotos.JPG" style="width:100%; border-radius:10px;">
+        <p style="text-align:center; color: var(--esmeralda);">Luxo e exclusividade em cada frasco.</p>
+    </section>
+
+    <section id="financeiro" class="content-section">
+        <h2>Indicadores Financeiros Chave</h2>
+        <p>A viabilidade financeira da Árabe Essence é sustentada por:</p>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Indicador Financeiro</th>
+                    <th>Valor (R$)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>TOTAL DE INVESTIMENTO INICIAL</td><td>R$ 63.130,41</td></tr>
+                <tr><td>DESPESA FIXA + VARIÁVEL MENSAL</td><td>R$ 5.015,00</td></tr>
+                <tr><td>FATURAMENTO BRUTO MENSAL</td><td>R$ 20.200,70</td></tr>
+                <tr><td>FATURAMENTO LÍQUIDO MENSAL</td><td>R$ 12.582,55</td></tr>
+                <tr><td>FATURAMENTO LÍQUIDO ANUAL</td><td>R$ 150.990,61</td></tr>
+                <tr><td>PRAZO MÉDIO DE RETORNO</td><td>5 meses</td></tr>
+            </tbody>
+        </table>
+
+        <h3>Lucratividade</h3>
+        <p>O negócio apresenta uma <strong>Lucratividade Anual</strong> projetada de <strong>67%</strong>.</p>
+    </section>
+
+    <section id="swot" class="content-section">
+        <h2>Análise SWOT</h2>
+        <ul>
+            <li class="forca"><h3>FORÇAS</h3><p>Perfumes de marca internacional...</p></li>
+            <li class="fraqueza"><h3>FRAQUEZAS</h3><p>Custo elevado dos importados...</p></li>
+            <li class="oportunidade"><h3>OPORTUNIDADES</h3><p>Pouca concorrência local...</p></li>
+            <li class="ameaca"><h3>AMEAÇAS</h3><p>Marketplace e concorrência online...</p></li>
+        </ul>
+    </section>
+
+    <section id="mensagem-final" class="content-section">
+        <h2>Mensagem Final</h2>
+        <p>AGRADECEMOS A O EMPENHO DOS PROFESSORES QUE MANTIVERAM O COMPROMISSO COM A TURMA 24ADM06 DURANTE O ANO 2024/2025, COMPARTILHANDO SEU CONHECIMENTO.
+
+FOI UMA BELA E ÁRDUA JORNADA. APRENDEMOS, RIMOS. MAS TUDO TEM UM FIM OU UM NOVO COMEÇO.
+
+OBRIGADO AOS DOCENTES.</p>
+        
+    </section>
+
+</main>
+
+<footer>
+    &copy; 2025 Árabe Essence | Todos os direitos reservados.
+</footer>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+    const links = document.querySelectorAll('.nav-link');
+    const sections = document.querySelectorAll('.content-section');
+
+    links.forEach(link => {
+        link.addEventListener('click', function (event) {
+            event.preventDefault();
+
+            sections.forEach(sec => sec.style.display = 'none');
+            links.forEach(l => l.classList.remove('active'));
+
+            this.classList.add('active');
+            document.querySelector(this.getAttribute('href')).style.display = 'block';
+
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+    });
+});
+</script>
+
+</body>
+</html>
